@@ -49,7 +49,7 @@ Every ability is listed in [`parity.toml`](https://github.com/bowerbird-si/larav
 
 The default expressions keep their PHP spelling. Custom headers and signatures use Go regex syntax without PHP delimiters. Invalid expressions return an error. Use a first capture for wrapped headers. Custom expressions use Go rune matching. Native matching does not reproduce PHP runtime PCRE resource limits.
 
-The API takes text or bytes. For a missing body, construct an empty email. An empty string produces one hidden fragment.
+The API takes a string, which may hold any bytes. For a missing body, construct an empty email. An empty string produces one hidden fragment.
 
 ## Installation and configuration
 
